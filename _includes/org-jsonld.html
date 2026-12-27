@@ -1,0 +1,226 @@
+{% comment %}Organization + ContactPoint + products/services. Keep in step with the copy in index.html.{% endcomment %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://www.vikabot.com/#organization",
+  "name": "VikaBot",
+  "url": "https://www.vikabot.com/",
+  "logo": "https://www.vikabot.com/assets/images/logo.png",
+  "description": "Leading AI hardware infrastructure solutions provider, delivering comprehensive technology services from consultation to implementation with industry-leading expertise.",
+  "email": "{{ site.email }}",
+  "telephone": "{{ site.contact.phone_tel }}",
+  "areaServed": [
+    "IN",
+    "AE"
+  ],
+  "address": [
+    {
+      "@type": "PostalAddress",
+      "addressCountry": "IN"
+    },
+    {
+      "@type": "PostalAddress",
+      "addressCountry": "AE"
+    }
+  ],
+  "contactPoint": [
+    {
+      "@type": "ContactPoint",
+      "contactType": "sales",
+      "telephone": "{{ site.contact.phone_tel }}",
+      "email": "{{ site.email }}",
+      "url": "https://www.vikabot.com/contact/"
+    },
+    {
+      "@type": "ContactPoint",
+      "contactType": "technical support",
+      "email": "support@vikabot.com"
+    }
+  ],
+  "knowsAbout": [
+    "NVIDIA Jetson",
+    "Intel NUC",
+    "RISC-V",
+    "Edge AI",
+    "AI servers",
+    "System integration",
+    "Verification and validation",
+    "ASPICE"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "VikaBot products and services",
+    "itemListElement": [
+      {
+        "@type": "OfferCatalog",
+        "name": "Products",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "url": "https://www.vikabot.com/products/",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "NVIDIA Jetson Modules",
+              "description": "Complete range of AI computing modules for edge applications",
+              "brand": {
+                "@id": "https://www.vikabot.com/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "url": "https://www.vikabot.com/products/",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "Intel NUC Systems",
+              "description": "Compact, powerful computing solutions for edge deployment",
+              "brand": {
+                "@id": "https://www.vikabot.com/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "url": "https://www.vikabot.com/products/",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "RISC-V Development Boards",
+              "description": "Open-source processor architecture development platforms",
+              "brand": {
+                "@id": "https://www.vikabot.com/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "url": "https://www.vikabot.com/products/",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "NVIDIA DGX-Spark",
+              "description": "High-performance AI workstations and servers",
+              "brand": {
+                "@id": "https://www.vikabot.com/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "url": "https://www.vikabot.com/products/",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "Custom ARM Modules",
+              "description": "Specialized ARM-based computing solutions",
+              "brand": {
+                "@id": "https://www.vikabot.com/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "url": "https://www.vikabot.com/products/",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "Tyan Enterprise Systems",
+              "description": "Professional rack and tower server solutions",
+              "brand": {
+                "@id": "https://www.vikabot.com/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "url": "https://www.vikabot.com/products/",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "Network Equipment",
+              "description": "Enterprise-grade networking infrastructure",
+              "brand": {
+                "@id": "https://www.vikabot.com/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "url": "https://www.vikabot.com/products/",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "Storage Solutions",
+              "description": "High-performance storage for data-intensive applications",
+              "brand": {
+                "@id": "https://www.vikabot.com/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "url": "https://www.vikabot.com/ai-desktop-products.html",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "AI Embedded SW Dev Platform",
+              "description": "Comparison of DGX Spark, Jetson Thor and Framework Desktop for edge AI development",
+              "brand": {
+                "@id": "https://www.vikabot.com/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "url": "https://www.vikabot.com/ai-surveillance-monitoring.html",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "Smart Edge Devices: AI surveillance monitoring use-case",
+              "description": "Edge AI hardware for industrial campuses with 50-100 cameras and radar integration",
+              "brand": {
+                "@id": "https://www.vikabot.com/#organization"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "@type": "OfferCatalog",
+        "name": "Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "url": "https://www.vikabot.com/services/",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Complete IT Hardware Solutions",
+              "description": "End-to-end hardware lifecycle management: installation, commissioning, integration and AMC support",
+              "provider": {
+                "@id": "https://www.vikabot.com/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "url": "https://www.vikabot.com/services/",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AI Testing & Development Services",
+              "description": "Testing and certification preparation for mobile AI apps, robotics and IoT, including ASPICE compliance",
+              "provider": {
+                "@id": "https://www.vikabot.com/#organization"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "url": "https://www.vikabot.com/services/",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "IT Recruitment Consultancy",
+              "description": "High-end IT niche profile recruitment",
+              "provider": {
+                "@id": "https://www.vikabot.com/#organization"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
+</script>

@@ -34,9 +34,9 @@
             <div>
                 <h4 class="font-semibold mb-4">Contact</h4>
                 <ul class="space-y-2 text-gray-300">
-                    <li>contact@vikabot.com</li>
-                    <li>+971 54 7426099</li>
-                    <li>Whatsapp: +1 (555) 891-4201</li>
+                    <li><a href="mailto:{{ site.email }}" class="hover:text-white">{{ site.email }}</a></li>
+                    <li><a href="tel:{{ site.contact.phone_tel }}" class="hover:text-white">{{ site.contact.phone }}</a></li>
+                    {% if site.contact.whatsapp != "" %}<li><a href="https://wa.me/{{ site.contact.whatsapp }}" class="hover:text-white">WhatsApp: {{ site.contact.whatsapp_display }}</a></li>{% endif %}
                     <li>India, UAE</li>
                 </ul>
             </div>

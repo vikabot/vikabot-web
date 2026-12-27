@@ -24,7 +24,7 @@ permalink: /contact/
                                 </svg>
                                 <div>
                                     <h3 class="font-semibold text-black mb-1">Email</h3>
-                                    <p class="text-gray-600">{{ site.email }}</p>
+                                    <p class="text-gray-600"><a href="mailto:{{ site.email }}" class="underline">{{ site.email }}</a></p>
                                 </div>
                             </div>
                             
@@ -34,7 +34,8 @@ permalink: /contact/
                                 </svg>
                                 <div>
                                     <h3 class="font-semibold text-black mb-1">Phone</h3>
-                                    <p class="text-gray-600">+971 54 7426099 and Whatsapp: +1 (555) 891-4201</p>
+                                    <p class="text-gray-600"><a href="tel:{{ site.contact.phone_tel }}" class="underline">{{ site.contact.phone }}</a></p>
+                                    {% if site.contact.whatsapp != "" %}<p class="text-gray-600"><a href="https://wa.me/{{ site.contact.whatsapp }}" class="underline">WhatsApp: {{ site.contact.whatsapp_display }}</a></p>{% endif %}
                                 </div>
                             </div>
                             
@@ -57,8 +58,6 @@ permalink: /contact/
                         <!-- Web3Forms Access Key -->
                         <input type="hidden" name="access_key" value="16dd6311-986e-496a-a71d-44463d906a40">
 
-                        <!-- Optional: Redirect to custom thank you page -->
-                        <input type="hidden" name="redirect" value="https://www.vikabot.com/thank-you">
 
                         <!-- Optional: Subject line for email -->
                         <input type="hidden" name="subject" id="email-subject" value="New Contact Form Submission from VikaBot.com">

@@ -7,6 +7,16 @@ description: >-
   with industry-leading expertise.
 baseurl: ""
 url: "https://www.vikabot.com"
+lang: en
+logo: /assets/images/logo.png
+
+# Contact details used by the footer, contact page and structured data.
+contact:
+  phone: "+971 54 7426099"
+  phone_tel: "+971547426099"
+  # WhatsApp: digits only with country code (wa.me format). Set whatsapp to "" to hide WhatsApp everywhere.
+  whatsapp: "971547426099"
+  whatsapp_display: "+971 54 7426099"
 twitter_username: vikabot
 github_username: vikabot
 

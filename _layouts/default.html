@@ -6,12 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     
     <title>{% if page.title %}{{ page.title | escape }} - {{ site.title | escape }}{% else %}{{ site.title | escape }}{% endif %}</title>
-    <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 160 | escape }}">
     
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
-    <link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
     
-    {% seo %}
+    {% comment %}jekyll-seo-tag writes the description, canonical, Open Graph and Twitter tags. title=false keeps the title above.{% endcomment %}
+    {% seo title=false %}
+    {% include org-jsonld.html %}
     {% feed_meta %}
     
     <script src="https://cdn.tailwindcss.com"></script>
@@ -30,9 +31,10 @@
     </script>
 </head>
 <body class="bg-white text-black font-sans">
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-white focus:px-4 focus:py-2">Skip to content</a>
     {% include header.html %}
     
-    <main class="min-h-screen">
+    <main id="main" class="min-h-screen">
         {{ content }}
     </main>
     

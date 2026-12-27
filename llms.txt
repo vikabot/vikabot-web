@@ -1,0 +1,36 @@
+# VikaBot
+
+> VikaBot supplies industrial-grade AI hardware (NVIDIA Jetson, Intel NUC, RISC-V, ARM, rack and tower AI servers)
+> and engineering services: product verification and validation including ASPICE certification support,
+> system integration for robotics, edge AI devices and enterprise deployments, IT hardware lifecycle support
+> and IT recruitment. VikaBot works in India and the UAE.
+
+How to buy: there is no online store. Ask for a quote, datasheet or discovery call through the contact form at
+https://www.vikabot.com/contact/ or by email. Prices are quoted per request.
+
+Contact: email contact@vikabot.com (technical support: support@vikabot.com), phone and WhatsApp +971 54 7426099
+(https://wa.me/971547426099), form https://www.vikabot.com/contact/
+
+## Products
+
+- [NVIDIA Jetson Modules](https://www.vikabot.com/products/): Complete range of AI computing modules for edge applications
+- [Intel NUC Systems](https://www.vikabot.com/products/): Compact, powerful computing solutions for edge deployment
+- [RISC-V Development Boards](https://www.vikabot.com/products/): Open-source processor architecture development platforms
+- [NVIDIA DGX-Spark](https://www.vikabot.com/products/): High-performance AI workstations and servers
+- [Custom ARM Modules](https://www.vikabot.com/products/): Specialized ARM-based computing solutions
+- [Tyan Enterprise Systems](https://www.vikabot.com/products/): Professional rack and tower server solutions
+- [Network Equipment](https://www.vikabot.com/products/): Enterprise-grade networking infrastructure
+- [Storage Solutions](https://www.vikabot.com/products/): High-performance storage for data-intensive applications
+- [AI Embedded SW Dev Platform](https://www.vikabot.com/ai-desktop-products.html): Comparison of DGX Spark, Jetson Thor and Framework Desktop for edge AI development
+- [Smart Edge Devices: AI surveillance monitoring use-case](https://www.vikabot.com/ai-surveillance-monitoring.html): Edge AI hardware for industrial campuses with 50-100 cameras and radar integration
+
+## Services
+
+- [Complete IT Hardware Solutions](https://www.vikabot.com/services/): End-to-end hardware lifecycle management: installation, commissioning, integration and AMC support
+- [AI Testing & Development Services](https://www.vikabot.com/services/): Testing and certification preparation for mobile AI apps, robotics and IoT, including ASPICE compliance
+- [IT Recruitment Consultancy](https://www.vikabot.com/services/): High-end IT niche profile recruitment
+
+## Company
+
+- [About](https://www.vikabot.com/about/)
+- [Contact and quote requests](https://www.vikabot.com/contact/)
